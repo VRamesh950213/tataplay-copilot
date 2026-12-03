@@ -6,7 +6,7 @@ The **Tata Play Subscriber Retention & Support Copilot** (synthetic, fictional d
 a grounded policy assistant (ChromaDB) and validated retention briefs. `generate_data.py` and `mock_llm.py` are unmodified.
 Every number below was written by the scripts that produced it.
 
-Environment: Python 3.14.5; pandas 3.1.1, numpy 2.4.6, scikit-learn 1.9.1, pydantic 2.14.4, langchain-core 1.8.4, chromadb 1.5.9, joblib 1.6.0, sentence-transformers 6.3.0.
+Environment: Python 3.12.10; pandas 3.1.1, numpy 2.4.6, scikit-learn 1.9.1, pydantic 2.14.4, langchain-core 1.8.4, chromadb 1.5.9, joblib 1.6.0, sentence-transformers 6.3.0.
 
 # Reproduce
 
