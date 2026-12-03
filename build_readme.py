@@ -58,6 +58,8 @@ python copilot.py
 {frag('partD4')}
 ## Task 5: Retention Copilot
 {frag('partD5')}
+All 15 briefs were produced from the top-3 retrieval as specified. `copilot.py` also contains a fallback that retries with retrieval restricted to `retention_offers_policy.txt`, but it was never triggered in this run (the `retrieval` field in `outputs/retention_briefs.jsonl` is `top3` for every line).
+
 # Limitations and Next Steps
 
 1. **Synthetic data.** All data comes from one generator with known rules; real subscribers are noisier, so real performance will be lower and thresholds must be re-tuned.
